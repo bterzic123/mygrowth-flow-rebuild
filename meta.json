@@ -1,0 +1,15 @@
+{
+  "scope": "flow",
+  "today": { "text": "every install answers 23 questions, then meets one paywall: “Unlock your full growth potential”", "source": "audit_frames" },
+  "prices": { "monthly": "$24.99", "yearly": "$69.99", "trial": "7 days", "source": "App Store listing; their paywall shows 24.99$ and 69.99$" },
+  "asks": ["What do you want to learn?", "What should we start with?", "Which era interests you most?", "Choose your daily learning target"],
+  "paywall": { "headline": "Unlock your full growth potential", "uses_answers": false },
+  "rebuild": "the subject they pick names the paywall's headline, the loader reads their answers back, and the plan shows their first lessons",
+  "ideas": [
+    { "n": 1, "title": "Name the subject they picked in the paywall headline", "screen": "Paywall", "outcome": "CR +15–20%" },
+    { "n": 2, "title": "Show their first lessons instead of an illustrative chart", "screen": "Your plan", "outcome": "CR +10–20%" },
+    { "n": 3, "title": "Make the loader read their answers back", "screen": "Loader", "outcome": "CR +10–15%" },
+    { "n": 4, "title": "Put your 4.5 stars and a real review next to the price", "screen": "Paywall", "outcome": "CR +10–15%" },
+    { "n": 5, "title": "Tie the free week to the plan it belongs to", "screen": "Paywall", "outcome": "CR +3–8%" }
+  ]
+}
